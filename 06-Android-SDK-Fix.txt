@@ -1,0 +1,48 @@
+Fix the existing GitHub Actions Android CI/CD workflow.
+
+The current build fails during Android SDK setup with:
+
+Warning: Failed to find package 'tools'
+Error: Process completed with exit code 1.
+
+Implement the following fixes:
+
+1. Remove all requests for the obsolete Android SDK
+   package named "tools".
+
+2. Replace the Android SDK setup step with:
+
+   - name: Set up Android SDK
+     uses: android-actions/setup-android@v3
+     with:
+       packages: 'platform-tools'
+
+3. Inspect the existing project compileSdk and build tools
+   requirements and install the corresponding SDK packages
+   using sdkmanager if required.
+
+4. Ensure the workflow uses a compatible Java version.
+
+5. Verify that the genuine Gradle wrapper exists and run:
+
+   chmod +x gradlew
+   ./gradlew --version
+   ./gradlew assembleDebug --stacktrace
+
+6. Upload the generated debug APK using
+   actions/upload-artifact@v4.
+
+7. Preserve all existing application code, UI, features
+   and functionality.
+
+8. Do not suppress build failures or use continue-on-error.
+
+9. Update the existing workflow instead of creating
+   duplicate workflows.
+
+10. Prepare the corrected files for another GitHub push.
+
+Commit message:
+Fix Android SDK setup and remove deprecated tools dependency
+
+Implement the fix directly. Do not simply explain it.
