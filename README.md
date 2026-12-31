@@ -9,6 +9,7 @@ Build a fitness diary for the time between classes. Your first milestone is to l
 3. Run the generated app in the preview. Use fictional entries for the workshop.
 4. Work through the checks below, then try one [extension](Challenges.md).
 5. Once your Android project is on GitHub, copy [the CI/CD prompt](CI-CD.txt) into the same AI Studio chat. Review the generated Gradle and workflow files before pushing them to your own app repository.
+6. If SDK setup fails with `Failed to find package 'tools'`, paste [the Android SDK fix prompt](06-Android-SDK-Fix.txt) into the same AI Studio chat. Review and push the workflow change, then check the new run in GitHub Actions.
 
 This repository contains prompts and exercises. Each student generates their own Android project. AI Studio needs internet during development. The finished tracker should run offline.
 
