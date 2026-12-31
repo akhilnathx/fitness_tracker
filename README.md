@@ -8,6 +8,7 @@ Build a fitness diary for the time between classes. Your first milestone is to l
 2. Open [CampusFit.txt](CampusFit.txt) on GitHub. Copy the entire prompt using the copy button or Raw view and paste it into AI Studio.
 3. Run the generated app in the preview. Use fictional entries for the workshop.
 4. Work through the checks below, then try one [extension](Challenges.md).
+5. Once your Android project is on GitHub, copy [the CI/CD prompt](CI-CD.txt) into the same AI Studio chat. Review the generated Gradle and workflow files before pushing them to your own app repository.
 
 This repository contains prompts and exercises. Each student generates their own Android project. AI Studio needs internet during development. The finished tracker should run offline.
 
